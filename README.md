@@ -7,6 +7,10 @@ Each reference lists what's worth borrowing from it, with timestamps.
 - **Hold on content when it matters.** If the content needs to be read or understood (a product, a message, an offer), stay on it about **1–2 seconds longer** before the next transition.
 - **Fast is fine for showcases.** For a general showcase or showreel, a quick transition → content → transition rhythm is fine.
 - **Favourite qualities:** transitions made from objects already on screen, bouncy and dynamic movement, graphics that interact with the content, clean stretchy slides.
+- **No abrupt appearance or disappearance, ever.** Nothing appears or vanishes in a single frame.
+  - **Coming in:** slide in (from off-frame or from behind something), fade in, grow from a point, rise from behind a mask, or draw on. A pop is fine when it's soft: it grows from about 30 % with a small bounce over about 0.5 s while its opacity fades up over at least about 0.25 s. Never 0 to 100 % opacity in one frame.
+  - **Going out:** slide out, fade out, pop out (shrink away), drift off-frame, or get covered by the next scene's object. Fade-outs last at least about 0.3 s.
+  - This covers everything: captions, labels, chips, stickers, accents, cards, backgrounds, vignettes. The only exceptions are a deliberate full-frame cut transition, or a hand-off where the old element lines up pixel for pixel with the one that replaces it.
 
 ## Anemon Studio house style (brand portfolio reels)
 
