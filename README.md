@@ -14,7 +14,7 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 
 | Part of the reel | Owner | How |
 |------|------|------|
-| Background | **Anemon** | Deep ultramarine blue `#00097E` with a rippling wave of light in every scene: Anemon blues in content scenes, iridescent in the opening and closing |
+| Background | **Anemon** | Deep ultramarine blue `#00097E` with a rippling wave of light and a fine film grain in every scene: Anemon blues in content scenes, iridescent in the opening and closing |
 | Glass 3D objects | **Anemon** | Rendered asset files only, never drawn in code. Only as transition carriers and as the intro/outro hero, never as loose decoration. No assets = no glass |
 | Intro | **Anemon stage, client logo** | The client logo enters whole on the blue stage (never sliced), around the glass hero if glass assets exist |
 | Outro | **Client, then Anemon** | Client lockup + service chips, then an on-screen object (or a glass asset) carries into the Anemon sign-off card |
@@ -32,6 +32,7 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 - **Content scenes:** Anemon blues only. Folds of electric blue `#0326E2` with soft white crests over the deep `#00097E` base, calm enough that the client's work stays the hero.
 - **Opening and closing** (the intro logo, and the outro lockup through the Anemon sign-off): the iridescent palette. The two palettes crossfade, never cut.
 - **Motion:** always clearly moving. The folds travel, ripple and pass over each other, never a still glow and never jittery or zig-zag.
+- **Grain texture:** a fine film-grain noise sits over the whole stage background (the deep blue and the wave), like a filmic or printed surface. It is subtle (fine, monochrome, about 25 % strength) and it shimmers slightly, changing many times a second so it never looks like a fixed pattern. It is **never** over the client's work: posts, products and captions stay clean.
 
 **Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They are **rendered asset files** (transparent PNG/WebP or alpha video in `anemon/glass/`), never drawn in code. They have only two jobs:
 1. **Transition carrier.** A glass object sweeps through and carries one scene into the next.
