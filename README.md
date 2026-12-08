@@ -13,6 +13,7 @@ Each reference lists what's worth borrowing from it, with timestamps.
 |-----|------|------|
 | 01 | `motion/ref01-motion-design.mp4` | showreel, kinetic-typography, ui-motion, shape-morph, mask-reveal, transition, card-carousel, loading-bar, vertical |
 | 02 | `motion/Motion Design Ref 2.mp4` | object-transition, bouncy, squash-stretch, line-work, graphic-interacts-with-footage, stretch-slide, ui-motion, landscape |
+| 03 | `motion/Motion Design Ref 3.mp4` | website-showcase, 3d-tilt, perspective-scroll, camera-move, motion-blur, depth-of-field, zoom-out-reveal, rewind, end-card, instagram |
 | 04 | `motion/Motion Design Ref 4.mp4` | brand-guidelines, wave-blur, gradient-background, background-texture, slow-drift, multi-box-layout, rule |
 
 ---
@@ -73,30 +74,35 @@ Fresh, playful, bouncy, optimistic. Smooth and elastic, with organic shapes.
 
 **Good for:** product explainers, app/SaaS promos, brand stories, anything that should feel friendly and energetic.
 
-Ref 03 — Website template showcase ("Maily" Framer template)
+---
 
-File: motion/Motion Design Ref 3.mp4
-Source: Framer website template promo / giveaway post, 720×576 (about 5:4), 14.6 s
+## Ref 03 — Website template showcase ("Maily" Framer template)
+File: `motion/Motion Design Ref 3.mp4`  
+Source: Framer website template promo / giveaway post, 720×576 (about 5:4), 14.6 s  
 Tags: website-showcase, 3d-tilt, perspective-scroll, camera-move, motion-blur, depth-of-field, zoom-out-reveal, rewind, end-card, instagram
 
-Pace: fast and fluid for the first 8.6 s, then a long calm hold. The whole page is shown in one continuous camera move with no cuts, and only the last screen slows down to be read.
+**Pace:** fast and fluid for the first 8.6 s, then a long calm hold. The whole page is shown in one continuous camera move with no cuts, and only the last screen slows down to be read.
 
-Why I like it: a great way to show many designs in one Instagram post. Instead of a slideshow of screenshots, the designs sit on one surface and the camera flies over them. It feels fun, fast and premium, and it shows off the size of the work.
+**Why I like it:** a great way to show many designs in one Instagram post. Instead of a slideshow of screenshots, the designs sit on one surface and the camera flies over them. It feels fun, fast and premium, and it shows off the size of the work.
 
-Worth borrowing:
+**Worth borrowing:**
 
-0:00.0–0:05.0 — Tilted page flythrough (favourite). The whole landing page lies on a flat plane tilted back in 3D, like a long poster lying on a table. The camera glides down it from top to bottom.
-Strong perspective: the near edge (bottom of frame) is big and close, the far edge is small and far away. Section titles like "Simple pricing" and "Why people love Maily" pass by huge in the foreground, then shrink as they move away.
-Depth of field + motion blur: the foreground is heavily blurred and smeared, the middle of the frame is sharp, and the far end is soft again. This sells the speed and the 3D depth.
-Pop-out elements: some pieces sit above the page instead of on it: 3D envelopes float around the hero, and the coloured tag pills ("Design", "Family", "IT-Team", "Work") hover and wobble over the categorization section. These give extra parallax so the page doesn't feel like a flat image.
-Ends on the logo: the move finishes on the giant blue "MAILY" footer wordmark, which is a strong full-stop.
-Why it works: one move shows every section in about 5 s. Even when the body text can't be read, you take in the style, the colours and how much work went into it.
-0:05.0–0:06.8 — Zoom-out reveal. The camera pulls back and the tilt flattens, so the whole long page shrinks into one tall strip in the middle of a white frame. For a moment you see the full design as a single object.
-Why it works: after the close-up rush, this gives the "wow, that's all one page" moment and a short breather before the next move.
-0:06.8–0:07.6 — Fast rewind scroll. The page whips back up to the top in under a second. Strong vertical motion blur, and the sections smear and stretch a little as they rush past. It reads as a "rewind", not a cut.
-0:07.6–0:08.6 — Ease into the hero + title drops in. The scroll slows down hard (strong ease-out), lands on the hero section and scales up. As it settles, a small "Giveaway" badge and the big title "Framer Template" slide down from the top, and the hero card settles under them.
-Why it works: the fast rewind ends in a soft landing, so the final message feels calm and clear after all the speed.
-0:08.6–0:14.6 — End card hold. Title + hero mockup with the floating envelopes, held for about 6 s. This is the "read me" moment, which matches the hold rule in General preferences.
+- 0:00.0–0:05.0 — **Tilted page flythrough (favourite).** The whole landing page lies on a flat plane tilted back in 3D, like a long poster lying on a table. The camera glides down it from top to bottom.
+  1. **Strong perspective:** the near edge (bottom of frame) is big and close, the far edge is small and far away. Section titles like "Simple pricing" and "Why people love Maily" pass by huge in the foreground, then shrink as they move away.
+  2. **Depth of field + motion blur:** the foreground is heavily blurred and smeared, the middle of the frame is sharp, and the far end is soft again. This sells the speed and the 3D depth.
+  3. **Pop-out elements:** some pieces sit above the page instead of on it: 3D envelopes float around the hero, and the coloured tag pills ("Design", "Family", "IT-Team", "Work") hover and wobble over the categorization section. These give extra parallax so the page doesn't feel like a flat image.
+  4. **Ends on the logo:** the move finishes on the giant blue "MAILY" footer wordmark, which is a strong full-stop.
+  - **Why it works:** one move shows every section in about 5 s. Even when the body text can't be read, you take in the style, the colours and how much work went into it.
+
+- 0:05.0–0:06.8 — **Zoom-out reveal.** The camera pulls back and the tilt flattens, so the whole long page shrinks into one tall strip in the middle of a white frame. For a moment you see the full design as a single object.
+  - **Why it works:** after the close-up rush, this gives the "wow, that's all one page" moment and a short breather before the next move.
+
+- 0:06.8–0:07.6 — **Fast rewind scroll.** The page whips back up to the top in under a second. Strong vertical motion blur, and the sections smear and stretch a little as they rush past. It reads as a "rewind", not a cut.
+
+- 0:07.6–0:08.6 — **Ease into the hero + title drops in.** The scroll slows down hard (strong ease-out), lands on the hero section and scales up. As it settles, a small "Giveaway" badge and the big title "Framer Template" slide down from the top, and the hero card settles under them.
+  - **Why it works:** the fast rewind ends in a soft landing, so the final message feels calm and clear after all the speed.
+
+- 0:08.6–0:14.6 — **End card hold.** Title + hero mockup with the floating envelopes, held for about 6 s. This is the "read me" moment, which matches the hold rule in General preferences.
 
 ---
 
