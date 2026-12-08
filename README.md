@@ -3,6 +3,8 @@
 A personal library of motion design references for any project.
 Each reference lists what's worth borrowing from it, with timestamps.
 
+> **Brand Reel skill for Claude Code:** this repo also holds the `/brand-reel` skill, which turns a client's brand folder into an Anemon portfolio motion. To install it, see [SETUP.md](SETUP.md).
+
 ## General preferences
 - **Hold on content when it matters.** If the content needs to be read or understood (a product, a message, an offer), stay on it about **1–2 seconds longer** before the next transition.
 - **Fast is fine for showcases.** For a general showcase or showreel, a quick transition → content → transition rhythm is fine.
@@ -35,7 +37,7 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 - **Deep blue** `#00097E`: the base of every scene, a deep ultramarine like the "Beneath the surface" post. Never swapped for the client's colour.
 - **Highlight yellow** `#F8EA02`: only on Anemon-owned parts (the sign-off card).
 - **Iridescent palette**: pink/magenta, orange, yellow, cyan and violet, for glass edges and the opening/closing wave.
-- **Logo**: always the real file from `anemon/logo/`, never retyped as text. On the blue stage use a light version (04, 05 or 06; default **06**, the multicolour blob), with its black background cut out. Never use 07 (the construction sheet with guide lines). 01 and 03 are black artwork, for light backgrounds only. It enters whole (pop up or scale in), never sliced.
+- **Logo**: always the real file from `anemon/logo/`, never retyped as text. On the blue stage use a light version (04, 05 or 06; default **06**, the multicolour blob), with its black background cut out (`anemon/logo/Anemon Logo-06 stage.png` is 06 already cut out and ready to use). Never use 07 (the construction sheet with guide lines). 01 and 03 are black artwork, for light backgrounds only. It enters whole (pop up or scale in), never sliced.
 
 **Wave background**: the stage is a **rippling wave of light**, like the Kloom video in [Ref 04](#ref-04--brand-guidelines-presentation-kloom-ai). It is broad, silky diagonal folds that sweep and ripple across the whole frame, **not round blobs or circular glows**.
 - **Everywhere:** it runs behind every scene, content scenes included. This is the Anemon exception to Ref 04's accent-only rule, which still applies to client work.
