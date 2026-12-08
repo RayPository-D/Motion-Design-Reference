@@ -14,22 +14,22 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 
 | Part of the reel | Owner | How |
 |------|------|------|
-| Background | **Anemon** | Electric blue `#0326E2` in every scene. Gradient blooms are optional and tuned per scene |
-| Glass 3D objects | **Anemon** | Only as transition carriers and as the intro/outro hero, never as loose decoration |
-| Intro | **Anemon stage, client logo** | The client logo builds itself on the blue stage around a glass hero object |
-| Outro | **Client, then Anemon** | Client lockup + service chips, then a glass object carries into the Anemon sign-off card |
+| Background | **Anemon** | Deep ultramarine blue `#00097E` in every scene. Gradient blooms are optional and tuned per scene |
+| Glass 3D objects | **Anemon** | Rendered asset files only, never drawn in code. Only as transition carriers and as the intro/outro hero, never as loose decoration. No assets = no glass |
+| Intro | **Anemon stage, client logo** | The client logo enters whole on the blue stage (never sliced), around the glass hero if glass assets exist |
+| Outro | **Client, then Anemon** | Client lockup + service chips, then an on-screen object (or a glass asset) carries into the Anemon sign-off card |
 | Deliverables | **Client** | Shown exactly as designed. Never recoloured or overlaid with Anemon effects |
 | Captions & labels | **Client** | Set in the client's fonts and colours |
 
 **Anemon tokens**
-- **Electric blue** `#0326E2`: the base of every scene. Never swapped for the client's colour.
+- **Deep blue** `#00097E`: the base of every scene, a deep ultramarine like the "Beneath the surface" post. Never swapped for the client's colour.
 - **Highlight yellow** `#F8EA02`: only on Anemon-owned parts (the sign-off card).
 - **Iridescent palette**: pink/magenta, orange, yellow, cyan and violet, for glass edges and gradient blooms.
 - **Wordmark**: "ANEMON STUDIO" in an elegant high-contrast serif, white, on two lines.
 
-**Gradient blooms**: soft, heavily blurred rainbow blooms or waves over the blue. Pick their hues per scene to flatter the work. They are accent only and follow the **Wave blur surface** rule in [Ref 04](#ref-04--brand-guidelines-presentation-kloom-ai): use them on calm/breathing scenes or nearly empty areas, never in every scene, and never behind busy content.
+**Gradient blooms**: soft, heavily blurred rainbow blooms or waves over the blue. Pick their hues per scene to flatter the work. They are accent only and follow the **Wave blur surface** rule in [Ref 04](#ref-04--brand-guidelines-presentation-kloom-ai): use them on calm/breathing scenes or nearly empty areas, never in every scene, and never behind busy content. They **move visibly**, like the Ref 04 video: each colour shape travels across a good part of the frame, passes the others and swells and shrinks. A barely-moving glow is too subtle.
 
-**Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They have only two jobs:
+**Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They are **rendered asset files** (transparent PNG/WebP or alpha video in `anemon/glass/`), never drawn in code. They have only two jobs:
 1. **Transition carrier.** A glass object sweeps through and carries one scene into the next.
 2. **Intro/outro hero.** One big glass object stars in the opening and closing.
 
@@ -154,12 +154,12 @@ Tags: brand-guidelines, wave-blur, gradient-background, background-texture, slow
 
 **Worth borrowing:**
 
-- 0:01–0:04 — **Wave blur on the full background.** A soft, heavily blurred wave of color fills the whole background and drifts slowly.
+- 0:01–0:04 — **Wave blur on the full background.** A soft, heavily blurred wave of color fills the whole background and flows: the colour shapes travel and morph across a large part of the frame.
 - 0:31–0:32 — **Wave blur in one box only.** In a multi-box layout, only one box gets the wave blur. The other boxes stay plain.
 
 ### Rule: Wave blur surface
 
-**What it is:** a soft, heavily blurred wave of color that fades into a lighter or darker tone. It has no hard edges and no readable shapes, and it is always slowly moving.
+**What it is:** a soft, heavily blurred wave of color that fades into a lighter or darker tone. It has no hard edges and no readable shapes, and it is always visibly moving.
 
 **When to use it:** as an accent, decided case by case. It is **not** a default background. Use it only where one of these holds:
 
@@ -178,5 +178,5 @@ If neither holds, do not use it.
 **Color:** pick the colors per brand from its palette. There is no fixed hue, and the rule is not tied to any topic or industry. Keep it to one or two hues that blend smoothly, never a rainbow.
 
 **Motion:**
-- The wave **always drifts slowly**, continuously, like slow water or a breath. It never snaps, jumps or flickers.
+- The wave **always moves, and the movement is clearly visible**, like the Ref 04 video: the colour shapes travel across a good part of the surface, pass each other, and swell and shrink. It is slow and continuous, like water, but never so subtle that it reads as a still glow. It never snaps, jumps or flickers.
 - It **eases in and eases out**. It never pops in and never cuts out abruptly.
