@@ -13,6 +13,7 @@ Each reference lists what's worth borrowing from it, with timestamps.
 |-----|------|------|
 | 01 | `motion/ref01-motion-design.mp4` | showreel, kinetic-typography, ui-motion, shape-morph, mask-reveal, transition, card-carousel, loading-bar, vertical |
 | 02 | `motion/Motion Design Ref 2.mp4` | object-transition, bouncy, squash-stretch, line-work, graphic-interacts-with-footage, stretch-slide, ui-motion, landscape |
+| 04 | `motion/Motion Design Ref 4.mp4` | brand-guidelines, wave-blur, gradient-background, background-texture, slow-drift, multi-box-layout, rule |
 
 ---
 
@@ -96,3 +97,39 @@ Why it works: after the close-up rush, this gives the "wow, that's all one page"
 0:07.6–0:08.6 — Ease into the hero + title drops in. The scroll slows down hard (strong ease-out), lands on the hero section and scales up. As it settles, a small "Giveaway" badge and the big title "Framer Template" slide down from the top, and the hero card settles under them.
 Why it works: the fast rewind ends in a soft landing, so the final message feels calm and clear after all the speed.
 0:08.6–0:14.6 — End card hold. Title + hero mockup with the floating envelopes, held for about 6 s. This is the "read me" moment, which matches the hold rule in General preferences.
+
+---
+
+## Ref 04 — Brand guidelines presentation (Kloom AI)
+File: `motion/Motion Design Ref 4.mp4`  
+Source: Kloom AI Compute brand guidelines presentation, motion by QClay, 72 s  
+Tags: brand-guidelines, wave-blur, gradient-background, background-texture, slow-drift, multi-box-layout, rule
+
+**Worth borrowing:**
+
+- 0:01–0:04 — **Wave blur on the full background.** A soft, heavily blurred wave of color fills the whole background and drifts slowly.
+- 0:31–0:32 — **Wave blur in one box only.** In a multi-box layout, only one box gets the wave blur. The other boxes stay plain.
+
+### Rule: Wave blur surface
+
+**What it is:** a soft, heavily blurred wave of color that fades into a lighter or darker tone. It has no hard edges and no readable shapes, and it is always slowly moving.
+
+**When to use it:** as an accent, decided case by case. It is **not** a default background. Use it only where one of these holds:
+
+1. **Breathing scene.** A calm scene that gives the eye a rest between busy, information-heavy scenes. → Put the wave on the **full background**.
+2. **Sparse box.** A box in a multi-box layout that holds only a short line of text or nothing at all. → Put the wave **inside that box only**. The other boxes stay plain.
+
+If neither holds, do not use it.
+
+**Do not:**
+- Put it on every background, or make it the house style for all scenes.
+- Put it on a box that is dense with content (charts, lists, UI, long text).
+- Use it on the full background of a busy scene.
+- Use it on the full background and inside a box in the same scene.
+- Fill several boxes in the same layout with it.
+
+**Color:** pick the colors per brand from its palette. There is no fixed hue, and the rule is not tied to any topic or industry. Keep it to one or two hues that blend smoothly, never a rainbow.
+
+**Motion:**
+- The wave **always drifts slowly**, continuously, like slow water or a breath. It never snaps, jumps or flickers.
+- It **eases in and eases out**. It never pops in and never cuts out abruptly.
