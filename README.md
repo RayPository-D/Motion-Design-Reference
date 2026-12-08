@@ -11,6 +11,12 @@ Each reference lists what's worth borrowing from it, with timestamps.
   - **Coming in:** slide in (from off-frame or from behind something), fade in, grow from a point, rise from behind a mask, or draw on. A pop is fine when it's soft: it grows from about 30 % with a small bounce over about 0.5 s while its opacity fades up over at least about 0.25 s. Never 0 to 100 % opacity in one frame.
   - **Going out:** slide out, fade out, pop out (shrink away), drift off-frame, or get covered by the next scene's object. Fade-outs last at least about 0.3 s.
   - This covers everything: captions, labels, chips, stickers, accents, cards, backgrounds, vignettes. The only exceptions are a deliberate full-frame cut transition, or a hand-off where the old element lines up pixel for pixel with the one that replaces it.
+- **Never cut a logo apart.** A logo (the client's or Anemon's) always moves as one whole piece: pop up, scale in, fade in, rise or slide in. Never slice it into letters or strips, and never reveal it with a wipe or mask that shows half a logo.
+- **Accents point at the subject (the cone rule).** Burst lines, sparkles and arrows sit on the open side of what they highlight, in clear space, never between the subject and other content. A burst is cone-shaped: its **narrow end points at the subject** and its **wide end fans away** into the open space. It grows in from the narrow end.
+- **Centre precisely.** Anything meant to be centred (indicator dots, chips, lockups) is centred by calculation from its real width, never by eye.
+- **Products at a comfortable size.** Show the whole product, centred, with breathing room: about half the frame height for the group, never cropped by the frame edge and never filling the frame.
+- **Showcase walls stay full.** A tilted wall or grid of work covers the whole frame from the moment it lands and through every drift and pull-back. When it leaves, it fades out or moves away in depth; its cropped edge never slides across the frame.
+- **Sequences glide.** A carousel or any repeated step motion never stops between steps: it slows as each card centres, then keeps moving. Make it slower rather than adding pauses.
 
 ## Anemon Studio house style (brand portfolio reels)
 
@@ -22,26 +28,27 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 | Glass 3D objects | **Anemon** | Rendered asset files only, never drawn in code. Only as transition carriers and as the intro/outro hero, never as loose decoration. No assets = no glass |
 | Intro | **Anemon stage, client logo** | The client logo enters whole on the blue stage (never sliced), around the glass hero if glass assets exist |
 | Outro | **Client, then Anemon** | Client lockup + service chips, then an on-screen object (or a glass asset) carries into the Anemon sign-off card |
-| Deliverables | **Client** | Shown exactly as designed. Never recoloured or overlaid with Anemon effects |
+| Deliverables | **Client** | Shown exactly as designed. Never recoloured or overlaid with Anemon effects (one exception: the soft edge vignette on full-frame walls, see below) |
 | Captions & labels | **Client** | Set in the client's fonts and colours |
 
 **Anemon tokens**
 - **Deep blue** `#00097E`: the base of every scene, a deep ultramarine like the "Beneath the surface" post. Never swapped for the client's colour.
 - **Highlight yellow** `#F8EA02`: only on Anemon-owned parts (the sign-off card).
 - **Iridescent palette**: pink/magenta, orange, yellow, cyan and violet, for glass edges and the opening/closing wave.
-- **Wordmark**: "ANEMON STUDIO" in an elegant high-contrast serif, white, on two lines.
+- **Logo**: always the real file from `anemon/logo/`, never retyped as text. On the blue stage use a light version (04, 05 or 06; default **06**, the multicolour blob), with its black background cut out. Never use 07 (the construction sheet with guide lines). 01 and 03 are black artwork, for light backgrounds only. It enters whole (pop up or scale in), never sliced.
 
 **Wave background**: the stage is a **rippling wave of light**, like the Kloom video in [Ref 04](#ref-04--brand-guidelines-presentation-kloom-ai). It is broad, silky diagonal folds that sweep and ripple across the whole frame, **not round blobs or circular glows**.
 - **Everywhere:** it runs behind every scene, content scenes included. This is the Anemon exception to Ref 04's accent-only rule, which still applies to client work.
 - **Content scenes:** Anemon blues only. Folds of electric blue `#0326E2` with soft white crests over the deep `#00097E` base, calm enough that the client's work stays the hero.
 - **Opening and closing** (the intro logo, and the outro lockup through the Anemon sign-off): the iridescent palette. The two palettes crossfade, never cut.
 - **Motion:** always clearly moving. The folds travel, ripple and pass over each other, never a still glow and never jittery or zig-zag.
-- **Quieter on sparse frames:** the emptier the frame, the lower the wave's opacity, so the type or logo leads instead of the background. As a guide: busy content scenes 100 %, an intro logo card on an open stage about 60 %, a sign-off card (wordmark + one line) about 45 %. The levels crossfade over about 1 s, never cut.
-- **Grain texture:** a fine film-grain noise sits over the whole stage background (the deep blue and the wave), like a filmic or printed surface. It is subtle: very fine (1 px), monochrome, about 15 % strength, noticeable on the lighter folds but never coarse or loud. It shimmers slightly, changing many times a second so it never looks like a fixed pattern. It is **never** over the client's work: posts, products and captions stay clean.
+- **Quieter on sparse frames:** the emptier the frame, the lower the wave's opacity, so the type or logo leads instead of the background. As a guide: busy content scenes 100 %, an intro logo card on an open stage about 60 %, a sign-off card (logo + one line) about 45 %. The levels crossfade over about 1 s, never cut.
+- **Grain texture:** a fine film-grain noise sits over the whole stage background (the deep blue and the wave), like a filmic or printed surface. It is subtle: very fine (1 px), monochrome, about 15 % strength, noticeable on the lighter folds but never coarse or loud. It shimmers slightly, changing many times a second so it never looks like a fixed pattern. It is **never** over the client's work: posts, products and captions stay clean (the one exception is the edge vignette below).
+- **Grainy vignette on full-frame showcase surfaces:** when the client's work fills the whole frame (a tilted feed wall, a big grid), its outer edges sink softly into the stage through a vignette in the stage blue `#00097E` with light grain on it. The centre stays clean and untouched. It is gentle, never a heavy frame: clear over the middle half, about 28 % near the edges and about 58 % in the corners, grain about 40 %. It eases in and out with the scene.
 
 **Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They are **rendered asset files** (transparent PNG/WebP or alpha video in `anemon/glass/`), never drawn in code. They have only two jobs:
 1. **Transition carrier.** A glass object sweeps through and carries one scene into the next.
-2. **Intro/outro hero.** One big glass object stars in the opening and closing.
+2. **Intro/outro hero.** One big glass object stars in the opening and closing (only if glass assets exist; otherwise the logo is the hero).
 
 **When the client's work clashes with the blue** (for example a blue brand): keep the blue. Separate the work with a white card border, a soft shadow, or a frame/device mockup.
 
@@ -78,14 +85,15 @@ Tags: showreel, kinetic-typography, ui-motion, shape-morph, mask-reveal, transit
 
 **Worth borrowing:**
 
-- 0:09.5–0:11.0 — **Card carousel.** A row of shapes slides smoothly to the left or right, like swiping through cards on a phone. Each card works as a window: its content (text, images, shapes) animates inside the card and never spills outside. The edges of the next card peek in from the side. The slide is smooth and continuous with a soft ease, never a hard snap.
+- 0:09.5–0:11.0 — **Card carousel.** A row of shapes slides smoothly to the left or right, like swiping through cards on a phone. Each card works as a window: its content (text, images, shapes) animates inside the card and never spills outside. The edges of the next card peek in from the side. The slide is smooth and continuous with a soft ease, never a hard snap. In a sequence, the row never stops between cards: it slows as each card centres, then keeps gliding.
 
 - 0:13.8–0:16.3 — **Shape cutout transition + loading bar (favourite).** One continuous chain, no hard cuts:
   1. **Iris close (0:13.8–0:14.2):** the purple frame shrinks into a circle, with the image still visible inside. The circle keeps shrinking into a small purple dot with a 4-point sparkle icon in it. Everything around it turns black.
-  2. **Sparkle burst + slit open (0:14.2–0:14.7):** the sparkle grows into a thin white outline star, rotates slightly and fades. A thin horizontal line appears across the middle and splits open like a slit, showing a narrow strip of the next footage (a city skyline).
+  2. **Sparkle burst + slit open (0:14.2–0:14.7):** the sparkle grows into a thin white outline star, rotates slightly and fades. A thin horizontal line draws in across the middle and splits open like a slit, showing a narrow strip of the next footage (a city skyline).
   3. **Block reveal (0:14.7–0:16.3):** the rest of the footage is uncovered through rectangular blocks of different heights, like bars of a barcode or equalizer. The bars grow and fill in column by column, top and bottom, until the full image shows. It feels like the picture is "loading in".
   - **Loading bar (0:14.7–0:15.3):** inside the opened strip, a thin white progress bar fills from left to right while the text "1M+ frames rendered" appears word by word ("1M+" → "frames" → "rendered"). The bar and the block reveal run at the same time, so the bar seems to be loading the image.
   - **Why it works:** each step starts from the previous one (circle → dot → star → line → strip → blocks), so the eye is led the whole way. The loading bar also gives the transition meaning: it's literally "rendering" the next scene, which matches the text.
+  - **Note:** the slit and the bars are a designed full-frame transition, so their straight edges are allowed. A scene's own cropped edge never slides across the frame.
 
 ---
 
@@ -104,6 +112,7 @@ Tags: object-transition, bouncy, squash-stretch, line-work, graphic-interacts-wi
   3. **Streak wipe (0:10.0–0:10.6):** the blob shrinks into a glowing yellow pill and zips across the frame to the right. Its trail opens a wedge-shaped cut behind it, like the streak is slicing the screen open, revealing the next footage. The wedge widens to full frame.
   4. **The dot carries on:** a small yellow dot keeps floating into the new scene, so the element ties the two scenes together.
   - **Why it works:** there's no separate "transition effect". The character on screen *is* the transition, and squash and stretch gives it weight and bounce.
+  - **Note:** the wedge wipe is a designed full-frame transition, so its cut edge is allowed. A scene's own cropped edge never slides across the frame.
 
 - 0:19.6–0:23.6 — **Line work that interacts with the content (favourite).**
   1. **Line draws in (0:19.6–0:20.0):** a thick, rounded ribbon line with a dark-green to lime gradient draws itself across the light background in an S-curve.
@@ -113,7 +122,7 @@ Tags: object-transition, bouncy, squash-stretch, line-work, graphic-interacts-wi
 
 - 0:32.6–0:34.6 — **Stretchy clean slide-in.**
   1. **Text types in (0:32.6–0:33.4):** "Smart layouts" types in letter by letter next to a tilted interface card, with a small bracket/cursor.
-  2. **Stretch slide (0:33.5–0:33.8):** everything slides off quickly to the left, and the next set of interface blocks slides in from the right. While moving, the elements **stretch wider** in the direction of motion (like a fast smear), then snap back to their normal shape with a tiny overshoot when they land. Clean, no blur mess.
+  2. **Stretch slide (0:33.5–0:33.8):** everything slides off quickly to the left, and the next set of interface blocks slides in from the right. While moving, the elements **stretch wider** in the direction of motion (like a fast smear), then spring back to their normal shape with a tiny overshoot when they land. Clean, no blur mess.
   3. **Glow → line (0:33.8–0:34.6):** a yellow glowing pill stretches and shrinks into a dot. The dot then draws a line path that connects the interface pieces, while "Clear actions" types in.
   - **Why it works:** the stretch makes a fast move feel smooth and intentional, and the snap-back gives it a satisfying landing.
 
@@ -147,6 +156,7 @@ Tags: website-showcase, 3d-tilt, perspective-scroll, camera-move, motion-blur, d
 
 - 0:05.0–0:06.8 — **Zoom-out reveal.** The camera pulls back and the tilt flattens, so the whole long page shrinks into one tall strip in the middle of a white frame. For a moment you see the full design as a single object.
   - **Why it works:** after the close-up rush, this gives the "wow, that's all one page" moment and a short breather before the next move.
+  - **In Anemon reels:** a wall of work stays full-frame. Use this zoom-out only as a deliberate "whole page as one object" beat on the blue stage, never as a wall that has half-emptied, and never on a white frame.
 
 - 0:06.8–0:07.6 — **Fast rewind scroll.** The page whips back up to the top in under a second. Strong vertical motion blur, and the sections smear and stretch a little as they rush past. It reads as a "rewind", not a cut.
 
@@ -168,6 +178,8 @@ Tags: brand-guidelines, wave-blur, gradient-background, background-texture, slow
 - 0:31–0:32 — **Wave blur in one box only.** In a multi-box layout, only one box gets the wave blur. The other boxes stay plain.
 
 ### Rule: Wave blur surface
+
+> **Anemon reels are the exception.** The Anemon stage runs the wave behind every scene, in Anemon's own colours: blues in content scenes, iridescent in the opening and closing (see the house style section). Everything below applies to client work and other projects.
 
 **What it is:** a soft, heavily blurred wave of color that fades into a lighter or darker tone. It has no hard edges and no readable shapes, and it is always visibly moving. Its shape is broad, silky **folds and ripples** that sweep across the surface, not round blobs or circular glows.
 
