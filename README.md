@@ -8,6 +8,47 @@ Each reference lists what's worth borrowing from it, with timestamps.
 - **Fast is fine for showcases.** For a general showcase or showreel, a quick transition → content → transition rhythm is fine.
 - **Favourite qualities:** transitions made from objects already on screen, bouncy and dynamic movement, graphics that interact with the content, clean stretchy slides.
 
+## Anemon Studio house style (brand portfolio reels)
+
+Every brand portfolio reel combines two visual languages. **Anemon Studio frames the reel, and the client brand fills it.** Think of a gallery: Anemon is the room, and the client's work hangs on the wall. Anemon never restyles the client's work, and the client's palette never repaints Anemon's stage.
+
+| Part of the reel | Owner | How |
+|------|------|------|
+| Background | **Anemon** | Electric blue `#0326E2` in every scene. Gradient blooms are optional and tuned per scene |
+| Glass 3D objects | **Anemon** | Only as transition carriers and as the intro/outro hero, never as loose decoration |
+| Intro | **Anemon stage, client logo** | The client logo builds itself on the blue stage around a glass hero object |
+| Outro | **Client, then Anemon** | Client lockup + service chips, then a glass object carries into the Anemon sign-off card |
+| Deliverables | **Client** | Shown exactly as designed. Never recoloured or overlaid with Anemon effects |
+| Captions & labels | **Client** | Set in the client's fonts and colours |
+
+**Anemon tokens**
+- **Electric blue** `#0326E2`: the base of every scene. Never swapped for the client's colour.
+- **Highlight yellow** `#F8EA02`: only on Anemon-owned parts (the sign-off card).
+- **Iridescent palette**: pink/magenta, orange, yellow, cyan and violet, for glass edges and gradient blooms.
+- **Wordmark**: "ANEMON STUDIO" in an elegant high-contrast serif, white, on two lines.
+
+**Gradient blooms**: soft, heavily blurred rainbow blooms or waves over the blue. Pick their hues per scene to flatter the work. They are accent only and follow the **Wave blur surface** rule in [Ref 04](#ref-04--brand-guidelines-presentation-kloom-ai): use them on calm/breathing scenes or nearly empty areas, never in every scene, and never behind busy content.
+
+**Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They have only two jobs:
+1. **Transition carrier.** A glass object sweeps through and carries one scene into the next.
+2. **Intro/outro hero.** One big glass object stars in the opening and closing.
+
+**When the client's work clashes with the blue** (for example a blue brand): keep the blue. Separate the work with a bloom tuned to contrast it, a soft shadow, or a frame/device mockup.
+
+**Examples (Anemon's own posts):**
+
+<p>
+  <img src="anemon/anemon-01-website-design.webp" width="24%" alt="Website design post: blue background, iridescent glass ribbon">
+  <img src="anemon/anemon-02-long-lasting.png" width="24%" alt="Long lasting post: glass tulip, rainbow gradient bloom">
+  <img src="anemon/anemon-03-beneath-surface.webp" width="24%" alt="Beneath the surface post: underwater photo with glass objects">
+  <img src="anemon/anemon-04-brand-identity-months.png" width="24%" alt="3-12 months post: glass S object, yellow highlight text">
+</p>
+<p>
+  <img src="anemon/anemon-05-good-client.webp" width="24%" alt="Good client post: periwinkle background, glass bubbles, gradient blob">
+  <img src="anemon/anemon-06-graphic-design-tips.png" width="24%" alt="Graphic design tips post: glass cross, pill, star and ribbon, yellow pill label">
+  <img src="anemon/anemon-07-made-in-2025.webp" width="24%" alt="Made in 2025 post: light variant with blue glass ribbon and yellow stars">
+</p>
+
 ## Index
 | Ref | File | Tags |
 |-----|------|------|
