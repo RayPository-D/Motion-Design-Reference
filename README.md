@@ -25,7 +25,7 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 | Part of the reel | Owner | How |
 |------|------|------|
 | Background | **Anemon** | Deep ultramarine blue `#00097E` with a rippling wave of light and a fine film grain in every scene: Anemon blues in content scenes, iridescent in the opening and closing |
-| Glass 3D objects | **Anemon** | Rendered asset files only, never drawn in code. Only as transition carriers and as the intro/outro hero, never as loose decoration. No assets = no glass |
+| Glass 3D objects | **Anemon** | Rendered asset files only, never drawn in code. Used as transition carriers, as the intro/outro hero, and as the supergraphic that pops in and leaves with a title or piece of content ([Ref 05](#ref-05--kinetic-title-pop-with-supergraphics-motion-bender)). Never as loose decoration. No assets = no glass |
 | Intro | **Anemon stage, client logo** | The client logo enters whole on the blue stage (never sliced), around the glass hero if glass assets exist |
 | Outro | **Client, then Anemon** | Client lockup + service chips, then an on-screen object (or a glass asset) carries into the Anemon sign-off card |
 | Deliverables | **Client** | Shown exactly as designed. Never recoloured or overlaid with Anemon effects (one exception: the soft edge vignette on full-frame walls, see below) |
@@ -46,9 +46,15 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 - **Grain texture:** a fine film-grain noise sits over the whole stage background (the deep blue and the wave), like a filmic or printed surface. It is subtle: very fine (1 px), monochrome, about 15 % strength, noticeable on the lighter folds but never coarse or loud. It shimmers slightly, changing many times a second so it never looks like a fixed pattern. It is **never** over the client's work: posts, products and captions stay clean (the one exception is the edge vignette below).
 - **Grainy vignette on full-frame showcase surfaces:** when the client's work fills the whole frame (a tilted feed wall, a big grid), its outer edges sink softly into the stage through a vignette in the stage blue `#00097E` with light grain on it. The centre stays clean and untouched. It is gentle, never a heavy frame: clear over the middle half, about 28 % near the edges and about 58 % in the corners, grain about 40 %. It eases in and out with the scene.
 
-**Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They are **rendered asset files** (transparent PNG/WebP or alpha video in `anemon/glass/`), never drawn in code. They have only two jobs:
+**Glass 3D objects**: clear glass or acrylic with strong refraction and iridescent rainbow edges. Shapes are abstract and smooth: twisted ribbons, tubes, blobs, pills, 4-point stars, puffy crosses, rings, S-curves. They are **rendered asset files** (transparent PNG/WebP or alpha video in `anemon/glass/`), never drawn in code. They have three jobs:
 1. **Transition carrier.** A glass object sweeps through and carries one scene into the next.
 2. **Intro/outro hero.** One big glass object stars in the opening and closing (only if glass assets exist; otherwise the logo is the hero).
+3. **Supergraphic that travels with the content** (from [Ref 05](#ref-05--kinetic-title-pop-with-supergraphics-motion-bender)). When a title, image or other piece of content pops in, a glass object pops in with it as its supergraphic, and when that content transitions out, its glass leaves with it. The glass is tied to that one piece of content: it never arrives on its own, never stays behind after its content has gone, and never carries over into the next scene unless it is also the transition carrier.
+   - **Coming in:** the glass starts a few frames before the content or at the same moment, and pops bigger than its final size before settling, so the content looks carried in by it. The content lands a beat later with a smaller, quicker version of the same pop.
+   - **Holding:** the glass keeps drifting, turning slowly or floating while the content is read, so the frame is calm but never frozen.
+   - **Going out:** the glass and its content leave together in the same direction or with the same move (both pop out, both get swept off by the transition, both zoom toward the camera).
+   - **New content, new glass:** each new title or piece of content brings its own glass object (a different shape, or the same one turned or re-sized), so every beat has its own pairing.
+   - **Placement:** the glass sits behind or beside the content and frames it. It never covers the words or the client's work, and the content stays the hero.
 
 **When the client's work clashes with the blue** (for example a blue brand): keep the blue. Separate the work with a white card border, a soft shadow, or a frame/device mockup.
 
@@ -73,6 +79,9 @@ Every brand portfolio reel combines two visual languages. **Anemon Studio frames
 | 02 | `motion/Motion Design Ref 2.mp4` | object-transition, bouncy, squash-stretch, line-work, graphic-interacts-with-footage, stretch-slide, ui-motion, landscape |
 | 03 | `motion/Motion Design Ref 3.mp4` | website-showcase, 3d-tilt, perspective-scroll, camera-move, motion-blur, depth-of-field, zoom-out-reveal, rewind, end-card, instagram |
 | 04 | `motion/Motion Design Ref 4.mp4` | brand-guidelines, wave-blur, gradient-background, background-texture, slow-drift, multi-box-layout, rule |
+| 05 | `motion/Motion Designer ref 5.mp4` | kinetic-typography, title-pop, supergraphic, graphic-travels-with-content, shape-burst, wipe-transition, logo-reveal, vertical |
+
+Each timestamp note below has a looping preview of that moment (GIFs in `motion/previews/`).
 
 ---
 
@@ -87,7 +96,12 @@ Tags: showreel, kinetic-typography, ui-motion, shape-morph, mask-reveal, transit
 
 - 0:09.5–0:11.0 — **Card carousel.** A row of shapes slides smoothly to the left or right, like swiping through cards on a phone. Each card works as a window: its content (text, images, shapes) animates inside the card and never spills outside. The edges of the next card peek in from the side. The slide is smooth and continuous with a soft ease, never a hard snap. In a sequence, the row never stops between cards: it slows as each card centres, then keeps gliding.
 
+  <img src="motion/previews/ref01-0095-0110.gif" width="220" alt="Preview 0:09.5–0:11.0">
+
 - 0:13.8–0:16.3 — **Shape cutout transition + loading bar (favourite).** One continuous chain, no hard cuts:
+
+  <img src="motion/previews/ref01-0138-0163.gif" width="220" alt="Preview 0:13.8–0:16.3">
+
   1. **Iris close (0:13.8–0:14.2):** the purple frame shrinks into a circle, with the image still visible inside. The circle keeps shrinking into a small purple dot with a 4-point sparkle icon in it. Everything around it turns black.
   2. **Sparkle burst + slit open (0:14.2–0:14.7):** the sparkle grows into a thin white outline star, rotates slightly and fades. A thin horizontal line draws in across the middle and splits open like a slit, showing a narrow strip of the next footage (a city skyline).
   3. **Block reveal (0:14.7–0:16.3):** the rest of the footage is uncovered through rectangular blocks of different heights, like bars of a barcode or equalizer. The bars grow and fill in column by column, top and bottom, until the full image shows. It feels like the picture is "loading in".
@@ -107,6 +121,9 @@ Tags: object-transition, bouncy, squash-stretch, line-work, graphic-interacts-wi
 **Worth borrowing:**
 
 - 0:08.6–0:10.6 — **Object becomes the transition (bouncy).** Uses something already on screen to move to the next scene:
+
+  <img src="motion/previews/ref02-0086-0106.gif" width="400" alt="Preview 0:08.6–0:10.6">
+
   1. **Pop out (0:08.6–0:09.0):** a glowing glass square holding a small yellow flower/sun icon shrinks and tilts. The yellow icon pops out of the square.
   2. **Squash and stretch bounce (0:09.0–0:10.0):** the yellow icon stretches into a streak as it shoots out, squashes into a wobbly blob when it lands, and bounces down to the left like a rubber ball. The empty square outline stays behind and fades. Each bounce overshoots a little and settles, which makes it feel alive and elastic.
   3. **Streak wipe (0:10.0–0:10.6):** the blob shrinks into a glowing yellow pill and zips across the frame to the right. Its trail opens a wedge-shaped cut behind it, like the streak is slicing the screen open, revealing the next footage. The wedge widens to full frame.
@@ -115,12 +132,18 @@ Tags: object-transition, bouncy, squash-stretch, line-work, graphic-interacts-wi
   - **Note:** the wedge wipe is a designed full-frame transition, so its cut edge is allowed. A scene's own cropped edge never slides across the frame.
 
 - 0:19.6–0:23.6 — **Line work that interacts with the content (favourite).**
+
+  <img src="motion/previews/ref02-0196-0236.gif" width="400" alt="Preview 0:19.6–0:23.6">
+
   1. **Line draws in (0:19.6–0:20.0):** a thick, rounded ribbon line with a dark-green to lime gradient draws itself across the light background in an S-curve.
   2. **Photo + line weave (0:20.0–0:21.0):** a photo of a person scales in, and the ribbon sweeps across it, curling into a loop around her head. Parts of the line pass **in front of** the photo and parts pass **behind** it, as if the line is wrapped around the image instead of sitting on top.
   3. **Hold with life (0:21.0–0:23.6):** the loop stays and frames the subject, while small glassy circles with icons drift around slowly, so the shot is calm but never frozen.
   - **Why it works:** the graphic and the photo share the same space (over and under), so they feel like one piece. The line also acts as a frame that points the eye to the person.
 
 - 0:32.6–0:34.6 — **Stretchy clean slide-in.**
+
+  <img src="motion/previews/ref02-0326-0346.gif" width="400" alt="Preview 0:32.6–0:34.6">
+
   1. **Text types in (0:32.6–0:33.4):** "Smart layouts" types in letter by letter next to a tilted interface card, with a small bracket/cursor.
   2. **Stretch slide (0:33.5–0:33.8):** everything slides off quickly to the left, and the next set of interface blocks slides in from the right. While moving, the elements **stretch wider** in the direction of motion (like a fast smear), then spring back to their normal shape with a tiny overshoot when they land. Clean, no blur mess.
   3. **Glow → line (0:33.8–0:34.6):** a yellow glowing pill stretches and shrinks into a dot. The dot then draws a line path that connects the interface pieces, while "Clear actions" types in.
@@ -148,6 +171,9 @@ Tags: website-showcase, 3d-tilt, perspective-scroll, camera-move, motion-blur, d
 **Worth borrowing:**
 
 - 0:00.0–0:05.0 — **Tilted page flythrough (favourite).** The whole landing page lies on a flat plane tilted back in 3D, like a long poster lying on a table. The camera glides down it from top to bottom.
+
+  <img src="motion/previews/ref03-0000-0050.gif" width="400" alt="Preview 0:00.0–0:05.0">
+
   1. **Strong perspective:** the near edge (bottom of frame) is big and close, the far edge is small and far away. Section titles like "Simple pricing" and "Why people love Maily" pass by huge in the foreground, then shrink as they move away.
   2. **Depth of field + motion blur:** the foreground is heavily blurred and smeared, the middle of the frame is sharp, and the far end is soft again. This sells the speed and the 3D depth.
   3. **Pop-out elements:** some pieces sit above the page instead of on it: 3D envelopes float around the hero, and the coloured tag pills ("Design", "Family", "IT-Team", "Work") hover and wobble over the categorization section. These give extra parallax so the page doesn't feel like a flat image.
@@ -155,15 +181,25 @@ Tags: website-showcase, 3d-tilt, perspective-scroll, camera-move, motion-blur, d
   - **Why it works:** one move shows every section in about 5 s. Even when the body text can't be read, you take in the style, the colours and how much work went into it.
 
 - 0:05.0–0:06.8 — **Zoom-out reveal.** The camera pulls back and the tilt flattens, so the whole long page shrinks into one tall strip in the middle of a white frame. For a moment you see the full design as a single object.
+
+  <img src="motion/previews/ref03-0050-0068.gif" width="400" alt="Preview 0:05.0–0:06.8">
+
   - **Why it works:** after the close-up rush, this gives the "wow, that's all one page" moment and a short breather before the next move.
   - **In Anemon reels:** a wall of work stays full-frame. Use this zoom-out only as a deliberate "whole page as one object" beat on the blue stage, never as a wall that has half-emptied, and never on a white frame.
 
 - 0:06.8–0:07.6 — **Fast rewind scroll.** The page whips back up to the top in under a second. Strong vertical motion blur, and the sections smear and stretch a little as they rush past. It reads as a "rewind", not a cut.
 
+  <img src="motion/previews/ref03-0068-0076.gif" width="400" alt="Preview 0:06.8–0:07.6">
+
 - 0:07.6–0:08.6 — **Ease into the hero + title drops in.** The scroll slows down hard (strong ease-out), lands on the hero section and scales up. As it settles, a small "Giveaway" badge and the big title "Framer Template" slide down from the top, and the hero card settles under them.
+
+  <img src="motion/previews/ref03-0076-0086.gif" width="400" alt="Preview 0:07.6–0:08.6">
+
   - **Why it works:** the fast rewind ends in a soft landing, so the final message feels calm and clear after all the speed.
 
 - 0:08.6–0:14.6 — **End card hold.** Title + hero mockup with the floating envelopes, held for about 6 s. This is the "read me" moment, which matches the hold rule in General preferences.
+
+  <img src="motion/previews/ref03-0086-0145.gif" width="400" alt="Preview 0:08.6–0:14.6">
 
 ---
 
@@ -175,7 +211,12 @@ Tags: brand-guidelines, wave-blur, gradient-background, background-texture, slow
 **Worth borrowing:**
 
 - 0:01–0:04 — **Wave blur on the full background.** A soft, heavily blurred wave of color fills the whole background and flows: the colour shapes travel and morph across a large part of the frame.
+
+  <img src="motion/previews/ref04-0010-0040.gif" width="220" alt="Preview 0:01–0:04">
+
 - 0:31–0:32 — **Wave blur in one box only.** In a multi-box layout, only one box gets the wave blur. The other boxes stay plain.
+
+  <img src="motion/previews/ref04-0310-0320.gif" width="220" alt="Preview 0:31–0:32">
 
 ### Rule: Wave blur surface
 
@@ -202,3 +243,45 @@ If neither holds, do not use it.
 **Motion:**
 - The wave **always moves, and the movement is clearly visible**, like the Ref 04 video: the colour shapes travel across a good part of the surface, pass each other, and swell and shrink. It is slow and continuous, like water, but never so subtle that it reads as a still glow. It never snaps, jumps or flickers.
 - It **eases in and eases out**. It never pops in and never cuts out abruptly.
+
+---
+
+## Ref 05 — Kinetic title pop with supergraphics (Motion Bender)
+File: `motion/Motion Designer ref 5.mp4`  
+Source: Motion Bender kinetic typography / logo template promo, vertical 9:16, 15 s  
+Tags: kinetic-typography, title-pop, supergraphic, graphic-travels-with-content, shape-burst, wipe-transition, logo-reveal, vertical
+
+**Pace:** a new word about every 2.5 s ("Modern" → "Stylish" → "Trending"), then the logo lands at 0:08.6 and holds to the end.
+
+**Why I like it:** every word arrives with its own big graphic shape behind it, and the word and its shape always come and go together. The shape isn't decoration: it's what delivers the word and what takes it away.
+
+**Worth borrowing:**
+
+- 0:00.0–0:02.3 — **Title pops in with its supergraphic.**
+
+  <img src="motion/previews/ref05-0000-0023.gif" width="220" alt="Preview 0:00.0–0:02.3">
+
+  1. **Shape arrives first (0:00.0–0:00.6):** a small purple square tumbles in from the bottom and spins as it rises to the centre.
+  2. **Burst (0:00.6–0:00.8):** the square bursts. Small shapes (dots, rings, outline triangles, a cross) and the loose letters of the word scatter out of it.
+  3. **Supergraphic and word land together (0:00.8–0:01.0):** the square grows into a big diamond behind the text while the letters fly into place and lock into "Modern". Accent shapes (a circle, a ring, outline triangles) settle around the diamond.
+  4. **Hold with life (0:01.0–0:02.3):** the diamond and the accents keep drifting slightly while the word is read.
+- 0:02.3–0:03.9 — **Swept out together, next pair pops in.**
+
+  <img src="motion/previews/ref05-0023-0039.gif" width="220" alt="Preview 0:02.3–0:03.9">
+
+  1. **Wipe out (0:02.4–0:02.7):** a big lilac slab sweeps across the frame and takes the word, the diamond and every accent with it. Nothing is left behind.
+  2. **Next carrier (0:02.7–0:03.3):** a new square tumbles in on the empty stage and opens into a square frame.
+  3. **New word, new supergraphic (0:03.3–0:03.9):** the frame bursts, the letters of "Stylish" fly together, and this time the supergraphic is a pair of long purple bars with outline shapes in the corners.
+- 0:05.3–0:06.6 — **Same chain, new shape.** "Stylish" and its bars are swept off by the slab, a square tumbles in and bursts, and "Trending" lands on a big rounded blob. Every word gets a different supergraphic, but the in and out logic stays the same.
+
+  <img src="motion/previews/ref05-0053-0066.gif" width="220" alt="Preview 0:05.3–0:06.6">
+
+- 0:07.9–0:09.2 — **Zoom out together, then the logo.** "Trending" and its circle grow toward the camera together, the letters spread apart and fly off-frame, and a radial burst of rays opens to reveal the logo, which lands whole with two small accent shapes.
+
+  <img src="motion/previews/ref05-0079-0092.gif" width="220" alt="Preview 0:07.9–0:09.2">
+
+**The rule to take:** the supergraphic and the content are one unit. They pop in together, with the shape a beat first so the content looks carried in. They hold together while the content is read. They leave together, with the same move. In Anemon reels the supergraphic is a glass object (see "Glass 3D objects" in the house style).
+
+**Feel:** punchy, graphic, rhythmic. Fast pops with a short, readable hold.
+
+**Good for:** title cards, captions over client work, carousel posts, any beat where a word or piece of content needs a moment of its own.
