@@ -70,3 +70,32 @@ When the user gives new general feedback, append a numbered rule in the same for
 
 18. **Keep sequences gliding, not slide-stop-slide.** A carousel, swipe run or any repeated step motion moves continuously: each step eases (slows as a card centres) but never comes to a full stop, so there's as little static time as possible. Make the motion slower rather than adding pauses; the slow pass is the reading time. Only the very first step eases in from rest and only the last eases out to rest (a Hermite curve per step, about 60 % of average speed at each card).
     *Why:* the carousel went slide, stop, slide and felt static between swipes (Java, 2026-12-08).
+
+19. **A logo never sits directly on a raster.** Between a logo and anything busy behind it (a glass render, a photo, a video, a textured wall), put a **solid shape or a soft blurred shape** in the stage colour or a brand colour, so the logo reads cleanly. The shape enters and leaves with the logo (same pop, same exit). A plain colour background or the soft wave stage is fine on its own.
+    *Why:* the client logo sat straight on the glass hero in the intro and got lost in its refractions (Java, 2026-12-09).
+
+20. **Overlays live exactly as long as their scene.** Vignettes, tints, grain masks and any full-frame overlay start at 0 % when their scene starts, reach 100 % over about 1 s, hold perfectly flat, and ramp out over about 1 s so they reach 0 exactly when the scene ends. Give the overlay its own ramp; don't borrow a faster entrance ease from the scene, and never switch it on partway through a scene.
+    - **Build it as one plain layer:** a single canvas or element drawn with normal blending, with any grain baked into it. No `mix-blend-mode` and no `mask-image` on overlays, especially next to a 3D-transformed layer: the browser drops and re-applies those effects during live playback, so the overlay blinks on and off even though every still frame looks right.
+    *Why:* the feed-wall vignette appeared out of nowhere, then appeared, disappeared and appeared again during playback (Java, 2026-12-09).
+
+## Supergraphics (glass objects)
+
+21. **Headlines get supergraphics at their corners.** A headline or caption box gets glass objects at **diagonally opposite corners**: one at the top-left of the first line and one at the bottom-right of the last line, or top-right and bottom-left. A cluster of two small objects at one corner is also fine.
+    - **Size:** small, about 1.5–2× the height of one headline box. They're accents, not a backdrop.
+    - **Placement:** each sits just outside its corner and overlaps **only its own box**, at the edge or padding, never a word. It may overlap one box and one box only: never a second caption box and never other content (another card, a type specimen, a phone, a product). If it would, move the caption or shrink the content beside it. Check with `scripts/glass-overlap-check.js`.
+    - **Motion:** each pops in a beat before its line (bigger than final, then settles), drifts and turns slowly while held, and leaves with its line.
+    - **Variety:** every headline gets its own pair of shapes. Don't repeat the same pair twice in a row.
+    *Why:* the user's placement example: a logo box with a torus and squiggle at the top-left corner and a spiral at the bottom-right (2026-12-09). Then a corner glass reached into the box above its caption: "it can only overlap 1 box" (Java, 2026-12-09).
+
+22. **Glass never holds up a product.** A glass object is never a pedestal, table, stand or plinth under a product, and never bigger than the product. Near a product it's a **small decoration on the side**, about a quarter of the product's height, beside or partly behind it, on the open side. If the product needs grounding, use a soft shadow under it.
+    *Why:* the glass dome was used as a big table under the bottle and galon (Java, 2026-12-09).
+
+## Scene entrances
+
+23. **Nothing shows early inside a scene that's still zooming in.** When a scene grows in (from a hole, a card or a point), anything in it that's meant to enter from off-frame (bands, waves, cards sliding in from an edge) stays hidden until the scene is at full size, then enters from outside the frame. Otherwise it shows up shrunk in the middle of the frame, with its edges visible.
+    *Why:* the brand-kit wave band showed up as a shrunk shape with straight edges at the 3 s mark while the scene zoomed out of the intro ring (Java, 2026-12-09).
+
+## Stage
+
+24. **The stage wave is darker than the base, not lighter.** In content scenes the wave's folds are deep navy shadows sitting on the base blue (darker than `#00097E`), with no white or light crests, so the stage stays calm and the client's work is the brightest thing on screen. The iridescent wave in the opening and closing is the only light wave. The exact values are in the house style.
+    *Why:* the user asked for the background wave to be darker than the solid blue instead of lighter, for every reel (2026-12-09).

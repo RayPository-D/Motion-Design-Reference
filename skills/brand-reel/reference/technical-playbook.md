@@ -53,6 +53,13 @@ Run all of these with the built-in browser. Fix the findings and re-run until cl
    - Run `setT(<time>)`, wait about 2 s, then screenshot.
    - Exits that shrink with an ease-in cubic still sit at about 30 % scale on the frame before they hide, and the pop scan flags them. End exits with an in-out ease instead.
    - Look for: overlaps between caption and content, text clipped by masks, elements off-stage when they shouldn't be, leftovers from the previous scene, clutter during transitions, and misaligned handoffs or morphs.
+   - Check the newer rules (motion rules 19–24):
+     - Does every logo have a solid or blurred plate between it and any raster behind it?
+     - Does every headline have its glass at diagonally opposite corners, small, and clear of every word (zoom in)? Run `scripts/glass-overlap-check.js` (set its groups and times): every glass must be "on its own box" and "touches nothing else".
+     - Is no glass object used as a stand under a product?
+     - Overlays (vignette, tint): sample their opacity every 0.2 s across the whole scene. It must climb steadily from 0 to 1 over about 1 s from the scene start, stay at exactly 1, and fall to 0 as the scene ends, with no dips. Also confirm in code that no overlay uses `mix-blend-mode` or `mask-image`: those blink only during live playback, so stills and the pop scan can't catch them.
+     - For every scene that zooms or grows in, screenshot its first 0.5 s: nothing that should enter from off-frame may show inside it while it's shrunk.
+     - The content-scene wave must be darker than the base blue; screenshot one content scene and compare.
    - Look at it as a designer would (motion rules 13–16): is every logo whole on every frame? Does every accent sit on the open side of its subject? Is everything meant to be centred actually centred (zoom in on dots and chips)? Is the product a comfortable size, whole and centred?
    - **Coverage check (rule 12):** for every tilted wall or grid, paste `scripts/coverage-check.js` (set its rig, time range and grid box). It must report "full". Also give the scene `clip-path: inset(0)` so tiles near the camera never spill outside the stage. Never move that clipped scene, though: its edge would cut across the frame (rule 17). Exit it with a fade or a depth move instead.
    - The pop scan skips anything inside a clip, so screenshot every clipped element's exit at 3–4 points and check for a straight cut edge.

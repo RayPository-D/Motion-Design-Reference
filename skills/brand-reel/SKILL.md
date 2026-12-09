@@ -1,6 +1,6 @@
 ---
 name: brand-reel
-description: Build an agency brand-portfolio motion video (a vertical showreel of every visual deliverable made for one client brand) as a scrubbable, recordable HTML animation. Use when the user gives a client brand folder and asks for a portfolio motion / brand reel / showcase video for any industry (dental, mineral water, housing, F&B…).
+description: Build an agency brand-portfolio motion video (a vertical showreel of every visual deliverable made for one client brand) as a scrubbable, recordable HTML animation. Use when the user gives a client brand folder and asks for a portfolio motion / brand reel / showcase video for any industry (dental, mineral water, housing, F&B…). Also use when the user asks to update or reinstall the brand-reel skill.
 ---
 
 # Brand Reel — agency portfolio motion
@@ -44,7 +44,13 @@ The user gives the **client's brand visuals**: usually a folder path (guidelines
 | `README.md` (motion reference + house style summary) | `reference/motion-design-reference.md` |
 | `anemon/` (posts, `logo/`, `glass/`) | `assets/anemon/` |
 
-`INSTALLED.txt` in this folder says when it was installed. If the user says the repo changed, tell them to download it again and re-run `install.ps1` (see SETUP.md in the repo). Don't edit the installed copy as a substitute for updating the repo.
+`INSTALLED.txt` in this folder says when and from which folder it was installed. Don't edit the installed copy as a substitute for updating the repo.
+
+**Updating the skill** (the user says "update the brand-reel skill", or that the repo changed):
+- If `INSTALLED.txt` points at a git clone (normally `%USERPROFILE%\.claude\repos\Motion-Design-Reference`, with a `.git` folder), run `git -C "<that folder>" pull`, then `powershell -NoProfile -ExecutionPolicy Bypass -File "<that folder>\install.ps1"`. If `git` isn't on PATH, use `C:\Program Files\Git\cmd\git.exe`. If GitHub asks to sign in, the user does it in the window that opens.
+- If the clone was made with **GitHub Desktop** (usually `Documents\GitHub\Motion-Design-Reference`), its bundled git (`%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`) can read and commit locally but has no GitHub sign-in from the command line. The user clicks **Fetch/Pull origin** in GitHub Desktop, then Claude runs `install.ps1` from that folder. To publish rule changes, Claude copies the files into the clone and commits, and the user clicks **Push origin**.
+- If it was installed from a downloaded ZIP (no `.git` folder), offer to switch to the git install from SETUP.md, or tell the user to download the ZIP again and re-run `install.ps1`.
+- Report what the installer printed, and tell the user to start a new session to use the updated skill.
 
 ---
 
@@ -90,7 +96,8 @@ Choose by deliverable type; invent new ones when the medium calls for it.
 - **Stationery / print**: pieces fly in and settle into a tilted fan or flat-lay; details (fields, footer icons) fill in once they land.
 - **Social carousels**: (a) single-card carousel with peeking neighbours and a counter; (b) posts living in a 3D-tilted phone feed — swipes inside a post, scrolls between posts, a like pop, a slide strip exploded behind the phone. Use more than one format if there's a lot of work, keeping each format distinct.
 - **Stories / vertical**: a fan of 9:16 cards rising from off-canvas, a ribbon line weaving over/under them, floating icon bubbles.
-- **Packaging / product** (e.g. bottles, boxes): a 3D turntable or label unwrap, a product dropping in with squash and stretch, an exploded view of the label layers, condensation/splash motifs if on brand.
+- **Packaging / product** (e.g. bottles, boxes): a 3D turntable or label unwrap, a product dropping in with squash and stretch, an exploded view of the label layers, condensation/splash motifs if on brand. Any glass here is a small accent at the side, never a stand under the product (motion rule 22).
+- **Headlines and captions (every scene):** glass supergraphics at diagonally opposite corners of the caption, a new pair of shapes for each (motion rule 21).
 - **Signage / billboard / environmental**: a mockup photo with the design sliding into perspective, a camera push-in, a day→night light change.
 - **Brochure / editorial**: page turns, a spread unfolding, a grid of pages zooming into one.
 - **Web / UI**: a browser or device frame scrolling, cursor interactions, components assembling.
