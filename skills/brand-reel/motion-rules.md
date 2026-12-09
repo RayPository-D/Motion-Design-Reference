@@ -100,6 +100,19 @@ When the user gives new general feedback, append a numbered rule in the same for
 25. **A weaving line follows one clear rule.** A ribbon or line that crosses a group of cards goes either behind all of them, or in front of all of them except the hero (usually the centre card), never an arbitrary over/under pattern. Shape its path so the crossings land where the rule shows: it passes behind the hero and in front of the rest.
     *Why:* the stories ribbon went over some cards and under others with no logic and "looked so random" (YDHC, 2026-12-09).
 
+## Captions
+
+26. **One sentence, one box.** When a caption's lines read as one sentence or one thought (a line break inside a phrase, like "A system with / a face"), set them in a single caption box with the lines stacked and centred inside it, not one box per line. Split into separate boxes only when the lines are separate ideas meant to land one at a time. The words still rise line by line inside the box, and the corner glass (rule 21) sits at the corners of that one box.
+    *Why:* "A system with" and "a face" sat in two separate boxes and read as two broken fragments (Medco EDMS, 2026-12-09).
+
+## Calm frames
+
+27. **One moving screen at a time.** When a scene shows several devices or screens together (a browser and a phone, two phones), only one of them plays or scrolls its content. The others slide in, then hold still (a slow bob is fine) with their screen full.
+    *Why:* the browser cycling pop-ups while the phone scrolled beside it was "too much movement on the screen" (Westside, 2026-12-09).
+
+28. **Keep a safe margin at the frame edges.** No content block sits closer than about 150 px to the top or bottom of the 1080×1920 frame (about 60 px at the sides). Glass carriers passing through and full-frame walls are the only exceptions. If a scene's collage doesn't fit, scale the whole group down instead of pushing pieces to the edge.
+    *Why:* the email signature card sat too close to the bottom edge (Westside, 2026-12-09).
+
 ## Stage
 
 24. **The stage wave is darker than the base, not lighter.** In content scenes the wave's folds are deep navy shadows sitting on the base blue (darker than `#00097E`), with no white or light crests, so the stage stays calm and the client's work is the brightest thing on screen. The iridescent wave in the opening and closing is the only light wave. The exact values are in the house style.
