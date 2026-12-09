@@ -95,6 +95,11 @@ When the user gives new general feedback, append a numbered rule in the same for
 23. **Nothing shows early inside a scene that's still zooming in.** When a scene grows in (from a hole, a card or a point), anything in it that's meant to enter from off-frame (bands, waves, cards sliding in from an edge) stays hidden until the scene is at full size, then enters from outside the frame. Otherwise it shows up shrunk in the middle of the frame, with its edges visible.
     *Why:* the brand-kit wave band showed up as a shrunk shape with straight edges at the 3 s mark while the scene zoomed out of the intro ring (Java, 2026-12-09).
 
+## Line work
+
+25. **A weaving line follows one clear rule.** A ribbon or line that crosses a group of cards goes either behind all of them, or in front of all of them except the hero (usually the centre card), never an arbitrary over/under pattern. Shape its path so the crossings land where the rule shows: it passes behind the hero and in front of the rest.
+    *Why:* the stories ribbon went over some cards and under others with no logic and "looked so random" (YDHC, 2026-12-09).
+
 ## Stage
 
 24. **The stage wave is darker than the base, not lighter.** In content scenes the wave's folds are deep navy shadows sitting on the base blue (darker than `#00097E`), with no white or light crests, so the stage stays calm and the client's work is the brightest thing on screen. The iridescent wave in the opening and closing is the only light wave. The exact values are in the house style.

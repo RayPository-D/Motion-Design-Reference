@@ -23,6 +23,7 @@ Each reference lists what's worth borrowing from it, with timestamps.
 - **Products at a comfortable size.** Show the whole product, centred, with breathing room: about half the frame height for the group, never cropped by the frame edge and never filling the frame.
 - **Showcase walls stay full.** A tilted wall or grid of work covers the whole frame from the moment it lands and through every drift and pull-back. When it leaves, it fades out or moves away in depth; its cropped edge never slides across the frame.
 - **Sequences glide.** A carousel or any repeated step motion never stops between steps: it slows as each card centres, then keeps moving. Make it slower rather than adding pauses.
+- **A weaving line follows one clear rule.** A ribbon or line crossing a group of cards goes behind all of them, or in front of all of them except the hero (usually the centre card), never an arbitrary over/under pattern.
 
 ## Anemon Studio house style (brand portfolio reels)
 
